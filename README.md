@@ -1,7 +1,8 @@
 # Topple Yard — a physics sandbox game
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![entry](https://make.fun/badge-entry.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/kaizenai-Mentor/topple-yard-physics-sandbox-game/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/kaizenai-Mentor/topple-yard-physics-sandbox-game/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 Build with balls, crates, planks, wheels, ramps and cars — then knock things
 down. A complete 2D physics sandbox that runs offline in a desktop browser
