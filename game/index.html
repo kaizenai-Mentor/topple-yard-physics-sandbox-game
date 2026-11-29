@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Topple Yard — Physics Sandbox</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #22303c; font-family: sans-serif; }
+  #wrap { position: fixed; inset: 0; display: flex; flex-direction: column; }
+  #toolbar {
+    display: flex; gap: 6px; align-items: center; flex-wrap: wrap;
+    padding: 8px 10px; background: #22303c; color: #fff;
+  }
+  #toolbar .brand { font-weight: bold; font-size: 18px; margin-right: 8px; color: #ffd94d; }
+  #toolbar button {
+    font: 14px sans-serif; padding: 7px 12px; border: 2px solid #4a6b8a;
+    border-radius: 8px; background: #33506b; color: #fff; cursor: pointer;
+  }
+  #toolbar button:hover { background: #40648a; }
+  #toolbar button.active { background: #ffd94d; color: #22303c; border-color: #ffd94d; }
+  #game { width: 100%; height: auto; aspect-ratio: 1280 / 800; max-height: 100%; margin: 0 auto; display: block; touch-action: none; background: #7ec8e3; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #foot { padding: 4px 12px; background: #22303c; color: #9fb3c8; font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="toolbar"><span class="brand">Topple Yard</span></div>
+  <canvas id="game" aria-label="Topple Yard: a physics sandbox. Build with balls, crates, planks, wheels, ramps and cars, then knock the tower down, score a goal, or bridge the gap."></canvas>
+  <div id="foot">Drag parts to fling them · R rotates a part · A / D drive the car · Space pauses · G flips gravity · C clears the yard</div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
